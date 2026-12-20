@@ -1,0 +1,18 @@
+{
+  "name": "postpass",
+  "version": "0.1.0",
+  "description": "PostPass: no pass, no post. Licence checks for marketing posts in Jira.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node test/rules.test.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^7.5.1",
+    "@forge/react": "^12.6.2",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  }
+}

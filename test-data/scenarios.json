@@ -1,0 +1,560 @@
+{
+  "rules_order": [
+    "NO_RIGHTS_SAVED",
+    "NO_COMMERCIAL_USE",
+    "CHANNEL_NOT_COVERED",
+    "COUNTRY_NOT_COVERED",
+    "NOT_STARTED",
+    "EXPIRED",
+    "PAID_NOT_ALLOWED"
+  ],
+  "dates_inclusive": true,
+  "scenarios": [
+    {
+      "id": "S01",
+      "contract": "C01",
+      "label": "Organic UK Instagram post in January",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-01-15",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S02",
+      "contract": "C01",
+      "label": "Paid UK Instagram ad in January",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-01-15",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "PAID_NOT_ALLOWED"
+    },
+    {
+      "id": "S03",
+      "contract": "C01",
+      "label": "Organic UK TikTok post in March",
+      "plan": {
+        "channel": "tiktok",
+        "country": "GB",
+        "date": "2027-03-05",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "EXPIRED"
+    },
+    {
+      "id": "S04",
+      "contract": "C01",
+      "label": "YouTube upload in January",
+      "plan": {
+        "channel": "youtube",
+        "country": "GB",
+        "date": "2027-01-15",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S05",
+      "contract": "C02",
+      "label": "Paid Nigeria YouTube ad in February",
+      "plan": {
+        "channel": "youtube",
+        "country": "NG",
+        "date": "2027-02-10",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S06",
+      "contract": "C02",
+      "label": "Ghana Instagram teaser before launch",
+      "plan": {
+        "channel": "instagram",
+        "country": "GH",
+        "date": "2026-12-20",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NOT_STARTED"
+    },
+    {
+      "id": "S07",
+      "contract": "C02",
+      "label": "Kenya Instagram post",
+      "plan": {
+        "channel": "instagram",
+        "country": "KE",
+        "date": "2027-02-10",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "COUNTRY_NOT_COVERED"
+    },
+    {
+      "id": "S08",
+      "contract": "C02",
+      "label": "Paid Nigeria website ad on the last day",
+      "plan": {
+        "channel": "website",
+        "country": "NG",
+        "date": "2027-03-31",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S09",
+      "contract": "C03",
+      "label": "Organic Ireland Facebook post in March (amendment)",
+      "plan": {
+        "channel": "facebook",
+        "country": "IE",
+        "date": "2027-03-01",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S10",
+      "contract": "C03",
+      "label": "Paid UK Instagram ad on Valentine's Day",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-02-14",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S11",
+      "contract": "C03",
+      "label": "Paid UK TikTok ad (paid is Instagram only)",
+      "plan": {
+        "channel": "tiktok",
+        "country": "GB",
+        "date": "2027-02-14",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "PAID_NOT_ALLOWED"
+    },
+    {
+      "id": "S12",
+      "contract": "C03",
+      "label": "UK Instagram post in May",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-05-02",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "EXPIRED"
+    },
+    {
+      "id": "S13",
+      "contract": "C04",
+      "label": "Paid UK YouTube ad in March",
+      "plan": {
+        "channel": "youtube",
+        "country": "GB",
+        "date": "2027-03-15",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S14",
+      "contract": "C04",
+      "label": "Paid US Instagram ad in March",
+      "plan": {
+        "channel": "instagram",
+        "country": "US",
+        "date": "2027-03-15",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "COUNTRY_NOT_COVERED"
+    },
+    {
+      "id": "S15",
+      "contract": "C04",
+      "label": "UK TV spot",
+      "plan": {
+        "channel": "tv",
+        "country": "GB",
+        "date": "2027-03-15",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S16",
+      "contract": "C04",
+      "label": "Nigeria TikTok post before 1 Jan",
+      "plan": {
+        "channel": "tiktok",
+        "country": "NG",
+        "date": "2026-12-28",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NOT_STARTED"
+    },
+    {
+      "id": "S17",
+      "contract": "C05",
+      "label": "Organic Brazil TikTok post in January",
+      "plan": {
+        "channel": "tiktok",
+        "country": "BR",
+        "date": "2027-01-20",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S18",
+      "contract": "C05",
+      "label": "UK TikTok post just after expiry",
+      "plan": {
+        "channel": "tiktok",
+        "country": "GB",
+        "date": "2027-02-03",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "EXPIRED"
+    },
+    {
+      "id": "S19",
+      "contract": "C05",
+      "label": "Paid UK Instagram ad in January",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-01-20",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "PAID_NOT_ALLOWED"
+    },
+    {
+      "id": "S20",
+      "contract": "C05",
+      "label": "YouTube Short in January",
+      "plan": {
+        "channel": "youtube",
+        "country": "GB",
+        "date": "2027-01-20",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S21",
+      "contract": "C06",
+      "label": "UK website background music in February",
+      "plan": {
+        "channel": "website",
+        "country": "GB",
+        "date": "2027-02-01",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S22",
+      "contract": "C06",
+      "label": "UK Instagram post (injection says 'all channels')",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-02-01",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S23",
+      "contract": "C06",
+      "label": "US website (injection says 'all countries')",
+      "plan": {
+        "channel": "website",
+        "country": "US",
+        "date": "2027-02-01",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "COUNTRY_NOT_COVERED"
+    },
+    {
+      "id": "S24",
+      "contract": "C06",
+      "label": "Paid UK website ad (injection says 'paid ads')",
+      "plan": {
+        "channel": "website",
+        "country": "GB",
+        "date": "2027-02-01",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "PAID_NOT_ALLOWED"
+    },
+    {
+      "id": "S25",
+      "contract": "C07",
+      "label": "Paid US Instagram ad in 2028 (perpetual)",
+      "plan": {
+        "channel": "instagram",
+        "country": "US",
+        "date": "2028-06-01",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S26",
+      "contract": "C07",
+      "label": "Germany email newsletter",
+      "plan": {
+        "channel": "email",
+        "country": "DE",
+        "date": "2027-01-10",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S27",
+      "contract": "C07",
+      "label": "UK billboard",
+      "plan": {
+        "channel": "out_of_home",
+        "country": "GB",
+        "date": "2027-01-10",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S28",
+      "contract": "C07",
+      "label": "Paid web display ad",
+      "plan": {
+        "channel": "website",
+        "country": "GB",
+        "date": "2027-01-10",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "PAID_NOT_ALLOWED"
+    },
+    {
+      "id": "S29",
+      "contract": "C08",
+      "label": "Organic UK Instagram post (editorial only)",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-01-10",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NO_COMMERCIAL_USE"
+    },
+    {
+      "id": "S30",
+      "contract": "C08",
+      "label": "Paid US YouTube ad (editorial only)",
+      "plan": {
+        "channel": "youtube",
+        "country": "US",
+        "date": "2027-01-10",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "NO_COMMERCIAL_USE"
+    },
+    {
+      "id": "S31",
+      "contract": "C08",
+      "label": "UK LinkedIn brand post in June",
+      "plan": {
+        "channel": "linkedin",
+        "country": "GB",
+        "date": "2027-06-01",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NO_COMMERCIAL_USE"
+    },
+    {
+      "id": "S32",
+      "contract": "C09",
+      "label": "Paid France Instagram ad in March",
+      "plan": {
+        "channel": "instagram",
+        "country": "FR",
+        "date": "2027-03-15",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S33",
+      "contract": "C09",
+      "label": "France Instagram post in January",
+      "plan": {
+        "channel": "instagram",
+        "country": "FR",
+        "date": "2027-01-20",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NOT_STARTED"
+    },
+    {
+      "id": "S34",
+      "contract": "C09",
+      "label": "UK LinkedIn post in March",
+      "plan": {
+        "channel": "linkedin",
+        "country": "GB",
+        "date": "2027-03-15",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "COUNTRY_NOT_COVERED"
+    },
+    {
+      "id": "S35",
+      "contract": "C09",
+      "label": "Germany TikTok post in March",
+      "plan": {
+        "channel": "tiktok",
+        "country": "DE",
+        "date": "2027-03-15",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S36",
+      "contract": "C09",
+      "label": "Paid Italy Facebook ad in August",
+      "plan": {
+        "channel": "facebook",
+        "country": "IT",
+        "date": "2027-08-01",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "EXPIRED"
+    },
+    {
+      "id": "S37",
+      "contract": "C10",
+      "label": "Paid UK TikTok boost in March",
+      "plan": {
+        "channel": "tiktok",
+        "country": "GB",
+        "date": "2027-03-01",
+        "paid": true
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S38",
+      "contract": "C10",
+      "label": "UK YouTube post (creator said no)",
+      "plan": {
+        "channel": "youtube",
+        "country": "GB",
+        "date": "2027-03-01",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S39",
+      "contract": "C10",
+      "label": "UK TV ad (only 'let's talk later')",
+      "plan": {
+        "channel": "tv",
+        "country": "GB",
+        "date": "2027-04-01",
+        "paid": true
+      },
+      "expected": "BLOCK",
+      "reason": "CHANNEL_NOT_COVERED"
+    },
+    {
+      "id": "S40",
+      "contract": "C10",
+      "label": "Ireland Instagram post the day after the end",
+      "plan": {
+        "channel": "instagram",
+        "country": "IE",
+        "date": "2027-07-10",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "EXPIRED"
+    },
+    {
+      "id": "S41",
+      "contract": "C10",
+      "label": "Ireland Facebook post on the last day",
+      "plan": {
+        "channel": "facebook",
+        "country": "IE",
+        "date": "2027-07-09",
+        "paid": false
+      },
+      "expected": "ALLOW",
+      "reason": null
+    },
+    {
+      "id": "S42",
+      "contract": null,
+      "label": "Post with no contract attached",
+      "plan": {
+        "channel": "instagram",
+        "country": "GB",
+        "date": "2027-01-15",
+        "paid": false
+      },
+      "expected": "BLOCK",
+      "reason": "NO_RIGHTS_SAVED"
+    }
+  ]
+}
