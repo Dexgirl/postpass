@@ -75,3 +75,7 @@ Project layout:
 - `src/index.js`: resolvers, agent actions and the workflow validator
 - `src/frontend/`: the ticket panel and licences page (UI Kit)
 - `test/` and `test-data/`: 10 sample contracts with an answer key and 42 scenarios
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
